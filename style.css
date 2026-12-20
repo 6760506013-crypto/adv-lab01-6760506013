@@ -1,1 +1,5 @@
 body { font-family: sans-serif; margin: 2rem; }
+
+nav { display: flex; gap: 1rem; background: #eef2ff; padding: 1rem; }
+
+h1 { color: #263b80; }
